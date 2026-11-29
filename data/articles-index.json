@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0052",
+    "slug": "video-me-subtitle-kaise-jode-hindi",
+    "title": "वीडियो में सबटाइटल कैसे जोड़ें: हिंदी के लिए YouTube के 5 क़दम",
+    "seoTitle": "वीडियो में सबटाइटल कैसे जोड़ें: 5 क़दम | TECH RWT AI",
+    "date": "2026-11-29",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "वीडियो में सबटाइटल कैसे जोड़ें? YouTube Studio में हिंदी के 5 क़दम, SRT फ़ाइल की शर्त, Instagram के लिए जले अक्षर और 4 जाँच। अपने 1 मिनट के क्लिप पर आज़माइए।",
+    "keyPoints": [
+      "YouTube Help के अनुसार स्वचालित कैप्शन की सूची में हिंदी है, पर कैप्शन में ग़लतियाँ हो सकती हैं, इसलिए Studio के Subtitles में हर पंक्ति जाँचिए",
+      "Studio में Subtitles खोलकर वीडियो चुनिए, ADD LANGUAGE से हिंदी जोड़िए और Subtitles कॉलम में ADD से तरीका चुनिए",
+      "YouTube की SRT फ़ाइल सादे UTF-8 में होनी चाहिए और उसमें शैली की जानकारी नहीं पढ़ी जाती",
+      "कई भाषाएँ एक साथ, बोली का एक-दूसरे पर चढ़ना, ख़राब आवाज़ या पहले हिस्से की लंबी चुप्पी हो तो स्वचालित कैप्शन न बनें, ऐसा Help पन्ना बताता है",
+      "ये जानकारी 29 नवंबर 2026 तक की है; भाषाओं की सूची, मेन्यू के नाम और टूल की शर्तें बदल सकती हैं"
+    ],
+    "image": "assets/img/video-me-subtitle-kaise-jode-hindi.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "वीडियो में सबटाइटल कैसे जोड़ें, खासकर हिंदी में? YouTube Help के पन्नों के आधार पर Studio के 5 क़दम, स्वचालित कैप्शन की सीमाएँ, SRT फ़ाइल की शर्त और Instagram जैसी जगह के लिए जले अक्षर, साथ में 30 मिनट की जाँच।",
+    "batch": 52,
+    "readingTime": 8,
+    "url": "articles/video-me-subtitle-kaise-jode-hindi.html",
+    "imageFull": "assets/img/video-me-subtitle-kaise-jode-hindi.png",
+    "imageCard": "assets/img/video-me-subtitle-kaise-jode-hindi.png"
+  },
+  {
     "id": "art-0051",
     "slug": "ai-se-purani-photo-theek-kare",
     "title": "AI से पुरानी फोटो ठीक करें: चेहरा न बदले, इसकी 4 जाँच",
