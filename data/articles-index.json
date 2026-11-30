@@ -1,5 +1,56 @@
 [
   {
+    "id": "art-0054",
+    "slug": "n8n-vs-zapier-vs-make",
+    "title": "n8n बनाम Zapier बनाम Make: मुफ़्त में किसमें कितना चलेगा?",
+    "seoTitle": "n8n बनाम Zapier बनाम Make: मुफ़्त सीमा | TECH RWT AI",
+    "date": "2026-11-30",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "n8n बनाम Zapier बनाम Make में टास्क, क्रेडिट और एक्ज़ीक्यूशन का फ़र्क समझें, एक उदाहरण का हिसाब देखें और 30 मिनट में अपने काम की महीने भर की खपत निकालें।",
+    "keyPoints": [
+      "n8n पूरा रन गिनता है, Zapier हर सफल कार्रवाई, और Make क्रेडिट",
+      "Zapier के मुफ़्त प्लान में महीने के 100 टास्क और दो क़दम वाले स्वचालन हैं",
+      "Make में हर 15 मिनट की जाँच 30 दिन में 2,880 क्रेडिट ले सकती है, जबकि मुफ़्त सीमा 1,000 है",
+      "ये जानकारी 30 नवंबर 2026 तक की है; पहले 5 परीक्षण चलाकर असली खपत देखें"
+    ],
+    "image": "assets/img/n8n-vs-zapier-vs-make.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "n8n बनाम Zapier बनाम Make में बड़ी संख्या देखकर चुनना भारी पड़ सकता है। तीनों अलग चीज़ गिनते हैं। 100 पूछताछ वाले एक उदाहरण से समझिए कि मुफ़्त सीमा कहाँ टूटती है।",
+    "batch": 54,
+    "readingTime": 6,
+    "url": "articles/n8n-vs-zapier-vs-make.html",
+    "imageFull": "assets/img/n8n-vs-zapier-vs-make.png",
+    "imageCard": "assets/img/n8n-vs-zapier-vs-make.png"
+  },
+  {
+    "id": "art-0053",
+    "slug": "yuva-ai-for-all-free-course",
+    "title": "Yuva AI For All कोर्स क्या है? सर्टिफिकेट से पहले 4 जाँच",
+    "seoTitle": "Yuva AI For All कोर्स क्या है? 4 जाँच | TECH RWT AI",
+    "date": "2026-11-30",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "Yuva AI For All कोर्स क्या है, हिंदी में कैसे करें और सर्टिफिकेट किस रास्ते से मिलेगा? नामांकन के क़दम और 4 जाँच पढ़कर 30 मिनट में पहला हिस्सा शुरू करें।",
+    "keyPoints": [
+      "IndiaAI मिशन का ये बुनियादी कोर्स मुफ़्त है और इसमें 6 हिस्से हैं",
+      "13 जनवरी 2026 की PIB विज्ञप्ति में हिंदी समेत 11 भारतीय भाषाएँ बताई गई हैं",
+      "IndiaAI के अनुसार सर्टिफिकेट के लिए FutureSkills Prime वाले लिंक से कोर्स पूरा करना ज़रूरी है",
+      "SWAYAM पर पढ़ाई मुफ़्त है, पर सर्टिफिकेट की परीक्षा का शुल्क लगता है",
+      "ये जानकारी 30 नवंबर 2026 तक की है; शर्तें बदल सकती हैं"
+    ],
+    "image": "assets/img/yuva-ai-for-all-free-course.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "Yuva AI For All कोर्स क्या है और क्या सिर्फ़ वीडियो देख लेने से सर्टिफिकेट मिल जाता है? नामांकन का रास्ता, 6 हिस्से, हिंदी भाषा और भरने से पहले की 4 जाँच यहाँ पढ़िए।",
+    "batch": 53,
+    "readingTime": 6,
+    "url": "articles/yuva-ai-for-all-free-course.html",
+    "imageFull": "assets/img/yuva-ai-for-all-free-course.png",
+    "imageCard": "assets/img/yuva-ai-for-all-free-course.png"
+  },
+  {
     "id": "art-0052",
     "slug": "video-me-subtitle-kaise-jode-hindi",
     "title": "वीडियो में सबटाइटल कैसे जोड़ें: हिंदी के लिए YouTube के 5 क़दम",
