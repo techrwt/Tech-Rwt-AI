@@ -1,5 +1,57 @@
 [
   {
+    "id": "art-0056",
+    "slug": "ai-temperature-setting-kya-hai",
+    "title": "Temperature क्या है? AI के जवाब बदलने वाली सेटिंग की जाँच",
+    "seoTitle": "Temperature क्या है? सही मान कैसे चुनें | TECH RWT AI",
+    "date": "2026-12-01",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "Temperature क्या है और AI के जवाब कैसे बदलता है? Google और Anthropic के दस्तावेज़ों में अलग-अलग सीमा, Top-P से फ़र्क और एक सवाल पर 5 मिनट की जाँच पढ़िए।",
+    "keyPoints": [
+      "Google क्लाउड के दस्तावेज़ के अनुसार Temperature टोकन चुनने में बेतरतीबी की मात्रा तय करता है; Gemini मॉडल में सीमा 0.0 से 2.0 और डिफ़ॉल्ट 1.0 है",
+      "Anthropic के SDK दस्तावेज़ में सीमा 0.0 से 1.0 और डिफ़ॉल्ट 1.0 है, इसलिए एक ही संख्या हर जगह एक ही चीज़ नहीं है",
+      "Anthropic और Google क्लाउड, दोनों के दस्तावेज़ों के अनुसार कम मान पर भी जवाब पूरी तरह एक जैसा आने की गारंटी नहीं है",
+      "Top-P तय करता है कि कौन से टोकन दौड़ में रहेंगे, Temperature तय करता है कि उनमें से चुनाव कितना बेतरतीब हो; एक बार में एक ही बदलिए",
+      "ये जानकारी 1 दिसंबर 2026 तक की है; सीमाएँ, डिफ़ॉल्ट और मॉडल की सुविधाएँ बदल सकती हैं"
+    ],
+    "image": "assets/img/ai-temperature-setting-kya-hai.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "Temperature क्या है और AI के जवाब इससे क्यों बदलते हैं? Google क्लाउड और Anthropic के दस्तावेज़ों के आधार पर सीमा और डिफ़ॉल्ट का फ़र्क, Top-P से अंतर, 0 पर भी जवाब न दोहराने की बात और एक सवाल पर 5 मिनट की जाँच यहाँ है।",
+    "batch": 56,
+    "readingTime": 5,
+    "url": "articles/ai-temperature-setting-kya-hai.html",
+    "imageFull": "assets/img/ai-temperature-setting-kya-hai.png",
+    "imageCard": "assets/img/ai-temperature-setting-kya-hai.png"
+  },
+  {
+    "id": "art-0055",
+    "slug": "whatsapp-voice-message-transcript-hindi",
+    "title": "वॉइस मैसेज ट्रांसक्रिप्ट क्या है? WhatsApp में 5 क़दम",
+    "seoTitle": "वॉइस मैसेज ट्रांसक्रिप्ट क्या है? 5 क़दम | TECH RWT AI",
+    "date": "2026-12-01",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "वॉइस मैसेज ट्रांसक्रिप्ट क्या है और WhatsApp में कैसे चालू करें? 5 क़दम, किसे पाठ दिखता है, हिंदी के समर्थन पर अलग-अलग स्रोत और 5 मिनट की जाँच पढ़िए।",
+    "keyPoints": [
+      "WhatsApp Help के अनुसार वॉइस मैसेज ट्रांसक्रिप्ट पहले से बंद रहता है; Chats की सेटिंग में चालू करके भाषा चुनिए और संदेश पर Transcribe दबाइए",
+      "WhatsApp Help के अनुसार ट्रांसक्रिप्ट फ़ोन पर बनता है और संदेश पाने वाले को दिखता है, भेजने वाले को नहीं",
+      "हिंदी के समर्थन पर स्रोत अलग-अलग हैं: GSMArena की 22 नवंबर 2024 की सूची में हिंदी नहीं थी, Business Standard (26 फ़रवरी 2025) ने आधिकारिक सूची में न होने पर भी हिंदी पर पाठ बनता देखा",
+      "भाषा न मिलना, समर्थित न होना और शोर ट्रांसक्रिप्ट न बनने के कारण बताए गए हैं; पैसे, तारीख़ और नाम सुनकर मिलाइए",
+      "ये जानकारी 1 दिसंबर 2026 तक की है; भाषाओं की सूची और सेटिंग के नाम बदल सकते हैं"
+    ],
+    "image": "assets/img/whatsapp-voice-message-transcript-hindi.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "वॉइस मैसेज ट्रांसक्रिप्ट क्या है, और क्या WhatsApp में हिंदी वॉइस नोट का पाठ मिलता है? WhatsApp के Help और ब्लॉग के आधार पर चालू करने के 5 क़दम, पाठ कौन देख सकता है, हिंदी पर अलग-अलग स्रोत और अपने फ़ोन पर 5 मिनट की जाँच यहाँ है।",
+    "batch": 55,
+    "readingTime": 5,
+    "url": "articles/whatsapp-voice-message-transcript-hindi.html",
+    "imageFull": "assets/img/whatsapp-voice-message-transcript-hindi.png",
+    "imageCard": "assets/img/whatsapp-voice-message-transcript-hindi.png"
+  },
+  {
     "id": "art-0054",
     "slug": "n8n-vs-zapier-vs-make",
     "title": "n8n बनाम Zapier बनाम Make: मुफ़्त में किसमें कितना चलेगा?",
