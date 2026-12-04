@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0058",
+    "slug": "api-key-leak-kya-kare",
+    "title": "API कुंजी लीक हो जाए तो क्या करें: पहले 30 मिनट के 5 क़दम",
+    "seoTitle": "API कुंजी लीक हो जाए तो क्या करें | TECH RWT AI",
+    "date": "2026-12-04",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "API कुंजी लीक हो जाए तो क्या करें? OpenAI, Google और GitHub Docs के आधार पर कुंजी बदलने का क्रम, कमिट मिटाना काफ़ी क्यों नहीं और 30 मिनट की जाँच यहाँ पढ़िए।",
+    "keyPoints": [
+      "GitHub Docs के अनुसार लीक हुई कुंजी को समझौता-ग्रस्त मानिए; फ़ाइल से हटाने, नया कमिट डालने या रिपॉज़िटरी मिटाने से वो सुरक्षित नहीं होती",
+      "OpenAI और Google, दोनों में क्रम एक है: बदली कुंजी बनाइए, ऐप में लगाइए, काम करता देखकर पुरानी को रद्द कीजिए",
+      "बदलने के बाद उपयोग और बिल जाँचिए, और ख़र्च की मासिक सीमा या बिलिंग अलर्ट चालू कीजिए",
+      "कुंजी कोड में नहीं, एनवायरनमेंट वेरिएबल में रखिए: OpenAI के लिए OPENAI_API_KEY, Google के लिए GEMINI_API_KEY या GOOGLE_API_KEY",
+      "ये जानकारी 4 दिसंबर 2026 तक की है; सेवाओं के पन्ने, सीमाएँ और स्क्रीन के नाम बदल सकते हैं"
+    ],
+    "image": "assets/img/api-key-leak-kya-kare.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "API कुंजी लीक हो जाए तो पहले क्या करें, और GitHub से मिटाने पर भी वो क्यों बची रहती है? OpenAI, Google और GitHub Docs के आधार पर पहले 30 मिनट के 5 क़दम, कुंजी बदलने का क्रम और AI से कोड बनवाते समय उसे रखने की सही जगह यहाँ है।",
+    "batch": 58,
+    "readingTime": 10,
+    "url": "articles/api-key-leak-kya-kare.html",
+    "imageFull": "assets/img/api-key-leak-kya-kare.png",
+    "imageCard": "assets/img/api-key-leak-kya-kare.png"
+  },
+  {
     "id": "art-0057",
     "slug": "farji-trading-app-kaise-pehchane",
     "title": "फर्जी ट्रेडिंग ऐप कैसे पहचानें: SEBI Check की 4 जाँच",
