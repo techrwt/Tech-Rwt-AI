@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0060",
+    "slug": "kisan-e-mitra-chatbot-kya-hai",
+    "title": "Kisan e-Mitra क्या है? PM-Kisan के सवाल हिंदी में पूछने का तरीका",
+    "seoTitle": "Kisan e-Mitra क्या है? सवाल पूछने के 5 क़दम | TECH RWT AI",
+    "date": "2026-12-07",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "Kisan e-Mitra क्या है और PM-Kisan की किस्त पर हिंदी में सवाल कैसे पूछें? आधिकारिक स्रोतों से 5 क़दम, जवाब की सीमा और 30 मिनट की जाँच। फ़ोन पर आज़माइए।",
+    "keyPoints": [
+      "PIB के 14 नवंबर 2025 के बयान के अनुसार Kisan e-Mitra 11 भाषाओं में चलता है, आवाज़ से बोलने पर भाषा पहचानता है और आवेदन की स्थिति व भुगतान का ब्योरा बताता है",
+      "Wadhwani AI के पन्ने के अनुसार जवाब पहले से तैयार साँचों में लाभार्थी का डेटा भरकर बनते हैं, इसलिए जवाब उतना ही सही है जितना पोर्टल पर दर्ज आपका रिकॉर्ड",
+      "जवाब को Know Your Status से मिलाइए; फ़र्क रहे तो पोर्टल पर शिकायत दर्ज कीजिए या 155261 पर बात कीजिए",
+      "PM-Kisan के नाम पर WhatsApp पर आई APK फ़ाइल इंस्टॉल न करें; Nagaland Police की चेतावनी के अनुसार फ़ोन का नियंत्रण जा सकता है",
+      "ये जानकारी 7 दिसंबर 2026 तक की है; भाषाओं की गिनती, पोर्टल के बटन और हेल्पलाइन बदल सकते हैं"
+    ],
+    "image": "assets/img/kisan-e-mitra-chatbot-kya-hai.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "Kisan e-Mitra क्या है और PM-Kisan की किस्त पर हिंदी में सवाल कैसे पूछें? PIB, लोकसभा के उत्तर और Wadhwani AI के पन्ने के आधार पर 5 क़दम, जवाब की सीमाएँ, नकली APK से बचाव और फ़ोन पर 30 मिनट की जाँच यहाँ है।",
+    "batch": 60,
+    "readingTime": 8,
+    "url": "articles/kisan-e-mitra-chatbot-kya-hai.html",
+    "imageFull": "assets/img/kisan-e-mitra-chatbot-kya-hai.png",
+    "imageCard": "assets/img/kisan-e-mitra-chatbot-kya-hai.png"
+  },
+  {
     "id": "art-0059",
     "slug": "gemma-4-apache-license-commercial-use",
     "title": "Gemma 4 Apache 2.0 लाइसेंस क्या है? व्यावसायिक उपयोग की 4 जाँच",
