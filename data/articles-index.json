@@ -16,7 +16,7 @@
       "30 मिनट की जाँच: Test URL पर एक कॉल भेजिए, फिर Production URL से प्रकाशित वर्कफ़्लो परखिए",
       "ये जानकारी 8 दिसंबर 2026 तक की है; बटनों के नाम और सीमाएँ बदल सकती हैं"
     ],
-    "image": "assets/img/webhook-kya-hai-n8n-zapier.png",
+    "image": "assets/img/webhook-kya-hai-n8n-zapier.webp",
     "imageCredit": "TECH RWT AI",
     "excerpt": "वेबहुक क्या है और n8n व Zapier में बिना कोड के इसे कैसे बनाएँ? आधिकारिक दस्तावेज़ों के आधार पर टेस्ट और प्रोडक्शन URL का फ़र्क, सुरक्षा के तरीक़े, गड़बड़ी की तालिका और 30 मिनट की जाँच यहाँ है।",
     "batch": 61,
