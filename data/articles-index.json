@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0061",
+    "slug": "webhook-kya-hai-n8n-zapier",
+    "title": "वेबहुक क्या है? n8n और Zapier में बिना कोड के URL बनाने के 5 क़दम",
+    "seoTitle": "वेबहुक क्या है? n8n और Zapier में 5 क़दम | TECH RWT AI",
+    "date": "2026-12-08",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "वेबहुक क्या है और n8n व Zapier में बिना कोड के वेबहुक URL कैसे बनाएँ? टेस्ट और प्रोडक्शन URL का फ़र्क, सुरक्षा और 30 मिनट की जाँच। अपने ऑटोमेशन पर आज़माइए।",
+    "keyPoints": [
+      "n8n के दस्तावेज़ के अनुसार हर Webhook नोड के दो URL होते हैं: Test URL (120 सेकंड सक्रिय, डेटा संपादक में दिखता है) और Production URL (वर्कफ़्लो प्रकाशित होने पर)",
+      "Zapier की सहायता सामग्री के अनुसार Catch Hook एक अनोखा URL देता है; Catch Raw Hook अनखुला डेटा (अधिकतम 2 MB) और हेडर देता है, और बंद Zap पर 404 मिलता है",
+      "वेबहुक URL को पासवर्ड जैसा मानिए: n8n में ऑथ और IP अनुमति-सूची लगाइए, लीक हो तो नया URL बनाइए",
+      "30 मिनट की जाँच: Test URL पर एक कॉल भेजिए, फिर Production URL से प्रकाशित वर्कफ़्लो परखिए",
+      "ये जानकारी 8 दिसंबर 2026 तक की है; बटनों के नाम और सीमाएँ बदल सकती हैं"
+    ],
+    "image": "assets/img/webhook-kya-hai-n8n-zapier.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "वेबहुक क्या है और n8n व Zapier में बिना कोड के इसे कैसे बनाएँ? आधिकारिक दस्तावेज़ों के आधार पर टेस्ट और प्रोडक्शन URL का फ़र्क, सुरक्षा के तरीक़े, गड़बड़ी की तालिका और 30 मिनट की जाँच यहाँ है।",
+    "batch": 61,
+    "readingTime": 6,
+    "url": "articles/webhook-kya-hai-n8n-zapier.html",
+    "imageFull": "assets/img/webhook-kya-hai-n8n-zapier.png",
+    "imageCard": "assets/img/webhook-kya-hai-n8n-zapier.png"
+  },
+  {
     "id": "art-0060",
     "slug": "kisan-e-mitra-chatbot-kya-hai",
     "title": "Kisan e-Mitra क्या है? PM-Kisan के सवाल हिंदी में पूछने का तरीका",
