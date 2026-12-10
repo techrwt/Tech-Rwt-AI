@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0063",
+    "slug": "ai-model-7b-matlab-kya-hai",
+    "title": "AI मॉडल में 7B का मतलब क्या है? RAM का हिसाब लगाना सीखें",
+    "seoTitle": "AI मॉडल में 7B का मतलब क्या है? | TECH RWT AI",
+    "date": "2026-12-10",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "AI मॉडल में 7B का मतलब क्या है और लैपटॉप की RAM में वो चलेगा या नहीं? पैरामीटर का सीधा हिसाब, 7B, 8B और 70B की तालिका और 30 मिनट की जाँच पढ़िए।",
+    "keyPoints": [
+      "web.dev के हिंदी पन्ने (30 मई 2024 को आख़िरी अपडेट) के अनुसार मॉडल के नाम का साइज़ उसके पैरामीटर की संख्या है: Gemma 2B माने लगभग दो अरब पैरामीटर, और ये अनुमानित श्रेणी है",
+      "सूत्र: वेट का आकार (GB) ≈ पैरामीटर (अरब में) × बाइट; FP16 में 7B लगभग 14 GB, 4-बिट में लगभग 3.5 GB (हमारा हिसाब)",
+      "Baseten के अनुसार Mixtral 8x7B में कुल 46.7 अरब पैरामीटर हैं, इसलिए नाम की संख्या सीधे गुणा न करें; मॉडल के पन्ने पर कुल आकार देखिए",
+      "अनुमान में लगभग 20 प्रतिशत अतिरिक्त जगह (Lenovo Press) और लंबी चैट का कैश जोड़िए; बड़ा नंबर हमेशा बेहतर मॉडल नहीं होता",
+      "ये जानकारी 10 दिसंबर 2026 तक की है; मॉडल के आकार और बिट के रूप बदल सकते हैं"
+    ],
+    "image": "assets/img/ai-model-7b-matlab-kya-hai.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "AI मॉडल में 7B का मतलब क्या है, और क्या वो आपके लैपटॉप की RAM में चलेगा? web.dev, Baseten और NVIDIA के पन्नों के आधार पर पैरामीटर का सीधा हिसाब, 7B, 8B और 70B की तालिका और अपने कंप्यूटर पर 30 मिनट की जाँच यहाँ है।",
+    "batch": 63,
+    "readingTime": 5,
+    "url": "articles/ai-model-7b-matlab-kya-hai.html",
+    "imageFull": "assets/img/ai-model-7b-matlab-kya-hai.png",
+    "imageCard": "assets/img/ai-model-7b-matlab-kya-hai.png"
+  },
+  {
     "id": "art-0062",
     "slug": "ai-image-prompt-kaise-likhe",
     "title": "AI इमेज प्रॉम्प्ट कैसे लिखें? वाक्य या कीवर्ड, टूल का फ़र्क",
