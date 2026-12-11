@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0064",
+    "slug": "ai-detector-kitna-bharosemand-hai",
+    "title": "AI डिटेक्टर कितना भरोसेमंद है? झूठा आरोप लगे तो 5 क़दम",
+    "seoTitle": "AI डिटेक्टर कितना भरोसेमंद है? 5 क़दम | TECH RWT AI",
+    "date": "2026-12-11",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "AI डिटेक्टर कितना भरोसेमंद है? OpenAI, Turnitin और Stanford के आँकड़े, 20 प्रतिशत से कम स्कोर की कमज़ोरी और झूठा आरोप लगे तो 5 क़दम। 30 मिनट में तैयारी कीजिए।",
+    "keyPoints": [
+      "OpenAI के सहायता पन्ने के अनुसार एआई-पहचान के साधन पर्याप्त भरोसेमंद नहीं पाए गए; उसके अपने डिटेक्टर ने शेक्सपियर और अमेरिकी स्वतंत्रता की घोषणा को एआई का लिखा बताया",
+      "Turnitin के अनुसार 20 प्रतिशत से कम का स्कोर कमज़ोर है (तारांकन), और वाक्य-स्तर पर झूठी पहचान लगभग 4 प्रतिशत है",
+      "Stanford HAI के 15 मई 2023 के लेख के अनुसार सात डिटेक्टरों ने अंग्रेज़ी दूसरी भाषा वाले विद्यार्थियों के 61.22 प्रतिशत TOEFL निबंधों को एआई का बताया",
+      "झूठा आरोप लगे तो रिपोर्ट माँगिए, ड्राफ़्ट का संस्करण इतिहास, नोट और स्रोत दिखाइए, और अपने तर्क मौखिक रूप से समझाइए",
+      "ये जानकारी 11 दिसंबर 2026 तक की है; आँकड़े और संस्थानों की नीतियाँ बदल सकती हैं, और ये क़ानूनी सलाह नहीं है"
+    ],
+    "image": "assets/img/ai-detector-kitna-bharosemand-hai.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "AI डिटेक्टर कितना भरोसेमंद है, और स्कोर देखकर कोई आप पर AI से लिखने का आरोप लगाए तो क्या करें? OpenAI, Turnitin और Stanford के आँकड़ों के आधार पर स्कोर का मतलब, किन पर ग़लती का ख़तरा ज़्यादा है, 5 क़दम और 30 मिनट की तैयारी यहाँ है।",
+    "batch": 64,
+    "readingTime": 6,
+    "url": "articles/ai-detector-kitna-bharosemand-hai.html",
+    "imageFull": "assets/img/ai-detector-kitna-bharosemand-hai.png",
+    "imageCard": "assets/img/ai-detector-kitna-bharosemand-hai.png"
+  },
+  {
     "id": "art-0063",
     "slug": "ai-model-7b-matlab-kya-hai",
     "title": "AI मॉडल में 7B का मतलब क्या है? RAM का हिसाब लगाना सीखें",
