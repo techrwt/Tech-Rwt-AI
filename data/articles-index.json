@@ -1,5 +1,57 @@
 [
   {
+    "id": "art-0070",
+    "slug": "csv-me-duplicate-kaise-hataye",
+    "title": "CSV फ़ाइल में डुप्लिकेट कैसे हटाएँ? AI से पहले 4 जाँच",
+    "seoTitle": "CSV फ़ाइल में डुप्लिकेट हटाने की 4 जाँच | TECH RWT AI",
+    "date": "2026-12-17",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "CSV फ़ाइल में डुप्लिकेट कैसे हटाएँ, और AI से मदद लेते समय डेटा कैसे बचाएँ? Excel और Google Sheets का तरीका, गिनती मिलाने की 4 जाँच और प्रॉम्प्ट का नमूना पढ़िए।",
+    "keyPoints": [
+      "Excel का Remove Duplicates और Google Sheets का UNIQUE हूबहू मिलान पर चलते हैं; छोटी वर्तनी या स्पेस की ग़लती से पंक्तियाँ अलग दिख सकती हैं",
+      "AI डेटा-सफ़ाई टूल में फ़ाइल अपलोड करने से पहले फ़ोन, ईमेल और आधार जैसे कॉलम हटाएँ या बदलें",
+      "AI से प्रॉम्प्ट में कॉलम के नाम, 3 से 5 नमूना पंक्तियाँ और मिलान का कॉलम लिखें, फिर नमूने पर परखें",
+      "सफ़ाई से पहले और बाद की पंक्तियों की गिनती मिलाएँ और मूल फ़ाइल की कॉपी रखें",
+      "ये जानकारी 17 दिसंबर 2026 तक की है; टूल की नीतियाँ और मेन्यू के नाम बदल सकते हैं"
+    ],
+    "image": "assets/img/csv-me-duplicate-kaise-hataye.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "CSV फ़ाइल में डुप्लिकेट कैसे हटाएँ, और AI से मदद लेते समय डेटा कैसे बचाएँ? Excel, Google Sheets और AI टूल के बारे में स्रोतों के आधार पर बिल्ट-इन तरीके की सीमा, प्रॉम्प्ट का नमूना और 4 जाँच यहाँ हैं।",
+    "batch": 70,
+    "readingTime": 5,
+    "url": "articles/csv-me-duplicate-kaise-hataye.html",
+    "imageFull": "assets/img/csv-me-duplicate-kaise-hataye.png",
+    "imageCard": "assets/img/csv-me-duplicate-kaise-hataye.png"
+  },
+  {
+    "id": "art-0069",
+    "slug": "suno-ai-gaana-commercial-use",
+    "title": "Suno AI गाना: मुफ़्त प्लान में कमर्शियल उपयोग की 4 जाँच",
+    "seoTitle": "Suno AI गाना: मुफ़्त प्लान का कमर्शियल नियम | TECH RWT AI",
+    "date": "2026-12-16",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "Suno AI से बना गाना यूट्यूब या बिज़नेस में चला सकते हैं? मुफ़्त और पेड प्लान का फ़र्क, कॉपीराइट का सवाल और प्रकाशन से पहले 4 जाँच। 30 मिनट में अपना गाना परखें।",
+    "keyPoints": [
+      "Suno के हब पन्ने के अनुसार मुफ़्त प्लान के गाने गैर-व्यावसायिक हैं, और Pro व Premier प्लान में कमर्शियल अधिकार बताए गए हैं (कंपनी का दावा)",
+      "एक तीसरे पक्ष के विश्लेषण के अनुसार Suno की शर्तें 10 अगस्त 2026 को अपडेट हुईं और 3 सितंबर 2026 से लागू हैं; मूल पाठ खुद जाँचें",
+      "लाइसेंस का उपयोग अधिकार और कॉपीराइट का मालिकाना हक़ अलग हैं; भारत में इस पर पक्का नियम हमें आधिकारिक स्रोत में नहीं मिला",
+      "मुफ़्त गाने को कमाई वाले वीडियो में न लगाएँ, और असली कलाकार की आवाज़ या नाम की नक़ल वाला प्रॉम्प्ट न डालें",
+      "ये जानकारी 17 दिसंबर 2026 तक की है; प्लान की शर्तें और मुक़दमों की स्थिति बदल सकती हैं"
+    ],
+    "image": "assets/img/suno-ai-gaana-commercial-use.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "Suno AI से बना गाना यूट्यूब या कमाई वाले वीडियो में लगा सकते हैं? Suno के हब पन्ने, तीसरे पक्ष के विश्लेषण और संगीत उद्योग के मुक़दमों की रिपोर्टों के आधार पर प्लान का फ़र्क, कॉपीराइट का सवाल और प्रकाशन से पहले 4 जाँच यहाँ हैं।",
+    "batch": 69,
+    "readingTime": 5,
+    "url": "articles/suno-ai-gaana-commercial-use.html",
+    "imageFull": "assets/img/suno-ai-gaana-commercial-use.png",
+    "imageCard": "assets/img/suno-ai-gaana-commercial-use.png"
+  },
+  {
     "id": "art-0066",
     "slug": "ai-phishing-kaise-pehchane",
     "title": "AI फ़िशिंग कैसे पहचानें? CERT-In की 5 लाल झंडियाँ",
