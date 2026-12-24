@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0074",
+    "slug": "google-ai-studio-app-kaise-banaye",
+    "title": "Google AI Studio से ऐप कैसे बनाएं: बिना कोडिंग के 5 क़दम",
+    "seoTitle": "Google AI Studio से ऐप कैसे बनाएं, 5 क़दम | TECH RWT AI",
+    "date": "2026-12-24",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "Google AI Studio से ऐप कैसे बनाएं? बिना कोडिंग सिर्फ़ विवरण लिखकर वेब या Android ऐप बनाने के 5 क़दम, मुफ़्त कोटा और पेड हिस्सों की जानकारी भी यहाँ है।",
+    "keyPoints": [
+      "Google AI Studio के Build Mode में प्रॉम्प्ट बॉक्स में ऐप का विवरण लिखते ही Antigravity एजेंट पूरा कोड लिखकर लाइव प्रीव्यू दिखाता है, वेब ऐप और Android ऐप दोनों के लिए।",
+      "Google के अपने प्लान पेज के अनुसार मुफ़्त वाले प्लान में मामूली रोज़ाना कोटा और Gemini Helium व Hydrogen मॉडल मिलते हैं; AI Pro में हर महीने 10 डॉलर के क्लाउड क्रेडिट जुड़ते हैं।",
+      "ऐप बनाना और निजी तौर पर जाँचना मुफ़्त है; दाम तब जुड़ता है जब ऐप क्लाउड रन पर सबके लिए चलाया जाए या Android ऐप को Play Store पर प्रकाशित करने का 25 डॉलर का एक बार का शुल्क भरा जाए।",
+      "Gemini API की कुंजी सर्वर-साइड में अपने आप सेव होती है और ब्राउज़र के कोड में नहीं दिखती, फिर भी ज़िप डाउनलोड करने के बाद कुंजी ख़ुद संभालनी पड़ती है।",
+      "ये जानकारी 24 दिसंबर 2026 तक की है; मुफ़्त कोटा, मॉडल की सूची और प्लान के दाम Google बिना सूचना बदल सकता है।"
+    ],
+    "image": "assets/img/google-ai-studio-app-kaise-banaye.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "Google AI Studio का Build Mode सादे वाक्यों से पूरा वेब या Android ऐप बना देता है, बिना एक लाइन कोड लिखे। यहाँ जानिए पहला ऐप बनाने के 5 क़दम, मुफ़्त में क्या मिलता है और पेड हिस्सा कहाँ से शुरू होता है।",
+    "batch": 74,
+    "readingTime": 5,
+    "url": "articles/google-ai-studio-app-kaise-banaye.html",
+    "imageFull": "assets/img/google-ai-studio-app-kaise-banaye.png",
+    "imageCard": "assets/img/google-ai-studio-app-kaise-banaye.png"
+  },
+  {
     "id": "art-0073",
     "slug": "sarvam-ai-indus-free-ya-paid",
     "title": "Sarvam AI Indus मुफ़्त है या पेड? प्लान की पूरी तालिका",
