@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-0076",
+    "slug": "n8n-workflow-automation-guide",
+    "title": "n8n क्या है? मुफ़्त में सेल्फ़-होस्ट करके पहला ऑटोमेशन बनाएँ",
+    "seoTitle": "n8n क्या है? मुफ़्त में ऑटोमेशन बनाएँ | TECH RWT AI",
+    "date": "2026-12-29",
+    "author": "TECH RAWAT AI टीम",
+    "featured": false,
+    "trending": false,
+    "searchDescription": "n8n क्या है, यह मुफ़्त है या नहीं, और Docker से सेल्फ़-होस्ट करके पहला ऑटोमेशन कैसे बनाएं, यहाँ साफ़ समझाया गया है। 10 मिनट में ख़ुद बनाना शुरू करें।",
+    "keyPoints": [
+      "n8n एक ओपन-सोर्स वर्कफ़्लो ऑटोमेशन सॉफ़्टवेयर है, जिसका सेल्फ़-होस्टेड Community एडिशन बिना किसी शुल्क के इस्तेमाल किया जा सकता है।",
+      "n8n.io की official pricing page के अनुसार, 29 दिसंबर 2026 तक Starter प्लान की कीमत सालाना बिलिंग पर 20 यूरो प्रति माह है, जिसमें 2,500 एक्ज़िक्यूशन शामिल हैं।",
+      "संस्करण 3.0 के बाद से n8n सिर्फ़ Docker के ज़रिए इंस्टॉल होता है, पुराने पैकेज-मैनेजर वाले तरीक़े अब काम नहीं करते।",
+      "क्लाउड पर n8n का कोई मुफ़्त प्लान नहीं है, सिर्फ़ 14 दिन का ट्रायल मिलता है, मुफ़्त इस्तेमाल के लिए सेल्फ़-होस्टिंग ज़रूरी है।",
+      "पहला वर्कफ़्लो बनाने के लिए सिर्फ़ एक ट्रिगर नोड और एक एक्शन नोड जोड़ना काफ़ी है, कोडिंग की ज़रूरत नहीं पड़ती।"
+    ],
+    "image": "assets/img/n8n-workflow-automation-guide.png",
+    "imageCredit": "TECH RWT AI",
+    "excerpt": "n8n क्या है, यह मुफ़्त है या नहीं, और Docker से सेल्फ़-होस्ट करके पहला वर्कफ़्लो कैसे बनाएं, यहाँ बताया गया है। बिना कोडिंग के ऐप्स, ईमेल और AI मॉडल को जोड़ना सीखें।",
+    "batch": 76,
+    "readingTime": 6,
+    "url": "articles/n8n-workflow-automation-guide.html",
+    "imageFull": "assets/img/n8n-workflow-automation-guide.png",
+    "imageCard": "assets/img/n8n-workflow-automation-guide.png"
+  },
+  {
     "id": "art-0075",
     "slug": "deepseek-computer-par-kaise-chalaye",
     "title": "डीपसीक को अपने सिस्टम पर कैसे चलाएं? मुफ़्त में 5 क़दम",
@@ -22,8 +48,8 @@
     "batch": 75,
     "readingTime": 5,
     "url": "articles/deepseek-computer-par-kaise-chalaye.html",
-    "imageFull": "assets/img/deepseek-computer-par-kaise-chalaye.png",
-    "imageCard": "assets/img/deepseek-computer-par-kaise-chalaye.png"
+    "imageFull": "assets/img/deepseek-computer-par-kaise-chalaye.webp",
+    "imageCard": "assets/img/deepseek-computer-par-kaise-chalaye-600.webp"
   },
   {
     "id": "art-0074",
